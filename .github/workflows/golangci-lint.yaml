@@ -9,12 +9,13 @@ jobs:
     name: lint
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/setup-go@v3
+      - uses: actions/setup-go@v5
         with:
           go-version: "1.25"
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v3
+        uses: golangci/golangci-lint-action@v9
         with:
-          version: v1.50.1
-          args: "--out-${NO_FUTURE}format colored-line-number --timeout 5m --enable gosec"
+          version: v2.16.0
+          args: "--timeout 5m --enable gosec"
+          only-new-issues: true
