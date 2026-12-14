@@ -36,7 +36,7 @@ func fatal(format string, args ...any) {
 }
 
 func fatalError(err error) {
-	fatal(err.Error())
+	fatal("%s", err.Error())
 }
 
 func isErrNotFound(err error) bool {
