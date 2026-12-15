@@ -12,7 +12,7 @@ The RelationalAI Software Development Kit for Go enables developers to access th
 
 ### Requirements
 
-* Go 1.18+
+* Go 1.25+
 
 ### Compile the SDK
 

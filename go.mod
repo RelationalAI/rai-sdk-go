@@ -1,6 +1,6 @@
 module github.com/relationalai/rai-sdk-go
 
-go 1.18
+go 1.25
 
 require (
 	github.com/apache/arrow/go/v7 v7.0.0
@@ -17,7 +17,7 @@ require (
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/goccy/go-json v0.7.10 // indirect
 	github.com/google/flatbuffers v2.0.0+incompatible // indirect
-	github.com/klauspost/compress v1.13.6 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/pierrec/lz4/v4 v4.1.9 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	golang.org/x/mod v0.5.1-0.20210830214625-1b1db11ec8f4 // indirect
